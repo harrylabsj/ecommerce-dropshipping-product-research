@@ -55,6 +55,11 @@ Use this skill when the user wants to:
 → **Expected output:** Weekly research SOP — trend-scanning (30 min), criteria-scoring top candidates (90 min), supplier-vetting (45 min), creative-brainstorming (15 min) — with scoring spreadsheet template and decision-journal format.
 
 
+
+### Scenario 2: 在多多跨境找爆品的野路子
+**User input:** "我在Temu上做店群，但不知道选什么品好。有没有快速找到下一个爆品的方法？"
+**Expected output:** 拼多多/Temu选品方法论——第一步：关注抖音/小红书/快手带货直播间，看哪个品在密集推广但淘宝/拼多多上竞争还不激烈（搜索量上升但商家数还没暴涨的阶段）；第二步：在1688跨境专供频道按"新品"排序，找最近上架且供应商有现货的品；第三步：在Temu和SHEIN前台按"飙升"和"最新"排序，看哪些品突然涨起来但还没被刷屏；第四步：用Google Trends查关键词在目标国（美国/欧洲）的搜索趋势，找搜索量上升30%以上的品。关键工具：1688跨境专供+神鹰数据+Google Trends+Temu前台。
+
 ## Safety
 - No marketplace scraping or real-time trend API access
 - No guarantee of profit or compliance clearance
